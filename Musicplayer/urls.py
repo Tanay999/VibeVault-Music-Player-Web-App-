@@ -21,9 +21,9 @@ from Musicplayer import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-     path('Songs/', include('Songs.urls')),
-     path('Playlists/', include('Playlists.urls')),
-     path('Users/', include('Users.urls')),
-     path('htmlwebsite/', include('htmlwebsite.urls')),
+    path('Songs/', include('Songs.urls')),
+    path('Playlists/', include('Playlists.urls')),
+    path('Users/', include('Users.urls')),
+    path('htmlwebsite/', include('htmlwebsite.urls')),
     
 ]

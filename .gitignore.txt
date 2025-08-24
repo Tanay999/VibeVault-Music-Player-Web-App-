@@ -1,0 +1,24 @@
+# Ignore Python virtual environments
+venv/
+*.venv/
+env/
+
+# Ignore Python bytecode and cache
+__pycache__/
+*.pyc
+
+# Ignore media files (like your songs)
+*.mp3
+*.wav
+*.mp4
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE-specific settings folders
+.vscode/
+.idea/
+
+# Ignore dependency folders (if you have a web frontend)
+node_modules
